@@ -1,0 +1,6 @@
+CREATE TABLE public.stores (
+    id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    name TEXT NOT NULL UNIQUE,
+    category TEXT NOT NULL
+
+);

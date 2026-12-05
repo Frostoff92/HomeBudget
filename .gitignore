@@ -1,2 +1,7 @@
 # Real financial data
 receipts.csv
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
