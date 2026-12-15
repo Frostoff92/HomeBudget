@@ -1,7 +1,26 @@
 # Real financial data
-receipts.csv
+*.csv
+*.xlsx
+*.xls
+*.xlsm
+*.ods
+/data/
+
+# Database backups and exports
+*.dump
+*.backup
+*.bak
+*.sql.gz
+/backups/
+/dumps/
 
 # Local environment variables and credentials
 .env
 .env.*
 !.env.example
+
+# Local documentation backups
+README_old.md
+
+# Local logs
+*.log
