@@ -24,3 +24,6 @@ README_old.md
 
 # Local logs
 *.log
+
+# Local data maintenance scripts
+/maintenance/
