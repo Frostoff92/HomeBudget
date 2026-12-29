@@ -1,0 +1,5 @@
+CREATE TABLE public.units (
+    id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    name TEXT NOT NULL UNIQUE
+        CHECK (TRIM(name) <> '')
+);
